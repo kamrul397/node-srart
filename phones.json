@@ -1,0 +1,46 @@
+{
+  "phones": [
+    {
+      "id": "1",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "os": "iOS 17",
+      "storageOptions": ["128GB", "256GB", "512GB", "1TB"],
+      "priceUSD": 999,
+      "features": [
+        "A17 Pro chip",
+        "Dynamic Island",
+        "USB-C",
+        "ProMotion Display"
+      ]
+    },
+    {
+      "id": "2",
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "os": "Android 14",
+      "storageOptions": ["256GB", "512GB", "1TB"],
+      "priceUSD": 1199,
+      "features": [
+        "Snapdragon 8 Gen 3",
+        "200MP Camera",
+        "S-Pen",
+        "AMOLED 120Hz"
+      ]
+    },
+    {
+      "id": "3",
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "os": "Android 14",
+      "storageOptions": ["128GB", "256GB", "512GB"],
+      "priceUSD": 999,
+      "features": [
+        "Tensor G3",
+        "AI Photo Editing",
+        "7-year updates",
+        "OLED display"
+      ]
+    }
+  ]
+}
